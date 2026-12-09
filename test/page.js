@@ -1,5 +1,4 @@
-// loads the stubs in a page, run with: npm run page. hypercore itself is left out of the bundle (-i hypercore),
-// it needs the patched browser stack of p2p-news-app first, so hypercore-archive only shows that it loads
+// npm run page. hypercore is left out of the bundle (-i hypercore) until it runs in the browser
 const modules = {
   'hypercore-archive': () => require('../lib/node_modules/hypercore-archive'),
   autocore: () => require('../lib/node_modules/autocore'),
