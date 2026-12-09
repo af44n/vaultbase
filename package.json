@@ -1,0 +1,19 @@
+{
+  "name": "vaultbase",
+  "version": "0.0.0",
+  "description": "all your base are belong to us, the base of the datashell vault",
+  "private": true,
+  "scripts": {
+    "page": "budo test/page.js:bundle.js --live --dir test -- -i hypercore"
+  },
+  "dependencies": {
+    "b4a": "^1.9.0",
+    "hypercore": "11.40.3",
+    "hypercore-crypto": "^3.6.1"
+  },
+  "devDependencies": {
+    "budo": "^11.8.4",
+    "standardx": "^7.0.0"
+  },
+  "license": "MIT"
+}
