@@ -4,7 +4,8 @@
   "description": "all your base are belong to us, the base of the datashell vault",
   "private": true,
   "scripts": {
-    "page": "budo test/page.js:bundle.js --live --dir test -- -i hypercore"
+    "page": "budo test/page.js:bundle.js --live --dir test -- -i hypercore",
+    "lint": "standardx"
   },
   "dependencies": {
     "b4a": "^1.9.0",
@@ -15,5 +16,42 @@
     "budo": "^11.8.4",
     "standardx": "^7.0.0"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "standardx": {
+    "ignore": [
+      "/node_modules/",
+      "!/lib/node_modules/**"
+    ],
+    "rules": {
+      "space-before-function-paren": [
+        "error",
+        "always"
+      ],
+      "func-call-spacing": [
+        "error",
+        "never"
+      ]
+    }
+  },
+  "eslintConfig": {
+    "env": {
+      "browser": true,
+      "node": true,
+      "es2021": true
+    },
+    "parserOptions": {
+      "ecmaVersion": 12,
+      "sourceType": "script"
+    },
+    "rules": {
+      "camelcase": "off",
+      "indent": [
+        "error",
+        2
+      ]
+    },
+    "ignorePatterns": [
+      "!lib/node_modules/"
+    ]
+  }
 }
